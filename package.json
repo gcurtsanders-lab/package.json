@@ -1,0 +1,11 @@
+{
+  "name": "shelter-sms-v2",
+  "version": "1.0.0",
+  "main": "api/sms.js",
+  "dependencies": {
+    "twilio": "^4.20.0"
+  },
+  "scripts": {
+    "start": "node api/sms.js"
+  }
+}
